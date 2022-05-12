@@ -6,8 +6,8 @@ This is a list of users of the Biip library. If you're using Biip, please add yo
 
 ### Companies
 
-- [Oda](https://oda.com/) - Oda is Norway's largest online grocery service. Oda uses Biip for all barcode parsing in their fulfillment centers.
-- **Lower Mainland Pharmacy Services** in British Columbia, Canada
+- **[Oda](https://oda.com/)** in Norway, Finland, and Germany. Oda is Norway's largest online grocery service. Oda uses Biip for all barcode parsing in their fulfillment centers.
+- **Lower Mainland Pharmacy Services** in British Columbia, Canada.
 
 ### People
 
