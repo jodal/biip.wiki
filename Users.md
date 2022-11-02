@@ -11,4 +11,4 @@ This is a list of users of the Biip library. If you're using Biip, please add yo
 
 ### People
 
-- @klausmcm
+- [@klausmcm](https://github.com/klausmcm)
